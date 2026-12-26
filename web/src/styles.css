@@ -1,0 +1,20 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0d1117; color: #e6edf3; }
+body { margin: 0; }
+main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+header h1 { margin: 0 0 0.25rem; }
+.card { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 1.25rem; margin-top: 1rem; }
+.badge { display: inline-block; font-size: 2rem; font-weight: 800; padding: 0.4rem 1.2rem; border-radius: 10px; margin: 0; }
+.green { background: #1a7f37; }
+.red { background: #b62324; }
+.amber { background: #9a6700; }
+.bad { color: #ff7b72; font-weight: 600; }
+.cipher { font-family: ui-monospace, monospace; color: #8b949e; overflow-wrap: anywhere; }
+table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; }
+th, td { text-align: left; padding: 0.4rem 0; border-bottom: 1px solid #30363d; vertical-align: top; }
+input, textarea { font: inherit; background: #0d1117; color: inherit; border: 1px solid #30363d; border-radius: 8px; padding: 0.4rem 0.6rem; }
+textarea { width: 100%; box-sizing: border-box; font-family: ui-monospace, monospace; }
+button { font: inherit; background: #238636; color: white; border: 0; border-radius: 8px; padding: 0.45rem 0.9rem; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: default; }
+button.danger { background: #b62324; }
+.error { background: #3d1214; border: 1px solid #b62324; border-radius: 8px; padding: 0.6rem; overflow-wrap: anywhere; cursor: pointer; }
+footer { margin-top: 2rem; color: #8b949e; font-size: 0.85rem; }

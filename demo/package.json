@@ -1,0 +1,7 @@
+{
+  "name": "solvent-demo",
+  "private": true,
+  "type": "module",
+  "scripts": { "record": "node --env-file=../.env record.mjs" },
+  "dependencies": { "playwright-core": "1.66.1", "viem": "2.58.15" }
+}

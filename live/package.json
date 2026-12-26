@@ -1,0 +1,13 @@
+{
+  "name": "solvent-live",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "smoke": "node --env-file=../.env smoke.ts",
+    "deploy": "node --env-file=../.env deploy.ts",
+    "seed": "node --env-file=../.env seed.ts"
+  },
+  "dependencies": { "@zama-fhe/sdk": "3.10.0", "viem": "2.58.15" },
+  "devDependencies": { "@types/node": "26.6.12", "typescript": "5.9.3" }
+}
