@@ -2,6 +2,6 @@
   "name": "solvent",
   "private": true,
   "scripts": {
-    "test": "npm ci --ignore-scripts --prefix contracts && npm test --prefix contracts && npm ci --ignore-scripts --prefix web && npm test --prefix web"
+    "test": "cd contracts && npm install --ignore-scripts --no-save && npm test && cd ../web && npm install --ignore-scripts --no-save && npm test"
   }
 }
